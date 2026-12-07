@@ -684,3 +684,20 @@ button, input, textarea, select, a { outline-offset: 3px; }
   .stats-cards { grid-template-columns: 1fr; }
   .stats-panel { padding: 18px; }
 }
+
+/* 隐藏 Netlify 部署自动注入的右下角悬浮徽章 */
+#netlify-badge,
+div[id^="netlify-badge"],
+iframe[src*="netlify.com"],
+a[href*="netlify.com"][target="_blank"]:not(.nav-link) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  position: absolute !important;
+  left: -9999px !important;
+  top: -9999px !important;
+}
