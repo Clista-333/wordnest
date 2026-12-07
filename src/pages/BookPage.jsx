@@ -41,7 +41,7 @@ export default function BookPage(props) {
 
   return (
     <div className="page book-page">
-      <Link to="/" className="back-link">返回全部单词本</Link>
+      <Link to="/" className={`back-link ${tab === 'study' || tab === 'flash' ? 'back-link--inline' : ''}`}>返回全部单词本</Link>
       <div className="book-page-header">
         <div>
           <span className="eyebrow">WORD BOOK</span>
